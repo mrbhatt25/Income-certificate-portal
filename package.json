@@ -1,0 +1,1 @@
+{"name":"thane-income-review","version":"2.0.0","private":true,"type":"module","scripts":{"start":"node src/serve.js","dev":"node src/serve.js","test":"node --test","build":"node src/build.js"},"engines":{"node":">=20"}}

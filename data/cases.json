@@ -1,0 +1,174 @@
+[
+  {
+    "year": "२०२५–२६",
+    "proofYear": "२०२५–२६",
+    "docs": [
+      "identity",
+      "address",
+      "income"
+    ],
+    "step": 0,
+    "status": "review",
+    "id": "TH-106",
+    "name": "सई पाटील",
+    "area": "कळवा",
+    "date": "2026-12-05",
+    "declared": 180000,
+    "proof": 180000,
+    "history": [
+      {
+        "action": "received",
+        "actor": "अर्ज नोंदणी",
+        "at": "2026-12-05T05:00:00.000Z",
+        "note": "प्रात्यक्षिकासाठी काल्पनिक नोंद"
+      }
+    ]
+  },
+  {
+    "year": "२०२५–२६",
+    "proofYear": "२०२४–२५",
+    "docs": [
+      "identity",
+      "address",
+      "income",
+      "declaration"
+    ],
+    "step": 1,
+    "status": "review",
+    "id": "TH-108",
+    "name": "आदित्य शिंदे",
+    "area": "वागळे इस्टेट",
+    "date": "2026-12-10",
+    "declared": 220000,
+    "proof": 285000,
+    "history": [
+      {
+        "action": "received",
+        "actor": "अर्ज नोंदणी",
+        "at": "2026-12-10T05:00:00.000Z",
+        "note": "प्रात्यक्षिकासाठी काल्पनिक नोंद"
+      },
+      {
+        "action": "forward",
+        "actor": "तहसील लिपिक",
+        "at": "2026-12-10T06:00:00.000Z",
+        "note": "नमुना पडताळणी पूर्ण"
+      }
+    ]
+  },
+  {
+    "year": "२०२५–२६",
+    "proofYear": "२०२५–२६",
+    "docs": [
+      "identity",
+      "address",
+      "income",
+      "declaration"
+    ],
+    "step": 2,
+    "status": "review",
+    "id": "TH-110",
+    "name": "रुचा जाधव",
+    "area": "माजिवडा",
+    "date": "2026-12-12",
+    "declared": 195000,
+    "proof": 195000,
+    "history": [
+      {
+        "action": "received",
+        "actor": "अर्ज नोंदणी",
+        "at": "2026-12-12T05:00:00.000Z",
+        "note": "प्रात्यक्षिकासाठी काल्पनिक नोंद"
+      },
+      {
+        "action": "forward",
+        "actor": "तहसील लिपिक",
+        "at": "2026-12-12T06:00:00.000Z",
+        "note": "नमुना पडताळणी पूर्ण"
+      },
+      {
+        "action": "forward",
+        "actor": "अव्वल कारकून",
+        "at": "2026-12-12T07:00:00.000Z",
+        "note": "नमुना पडताळणी पूर्ण"
+      }
+    ]
+  },
+  {
+    "year": "२०२५–२६",
+    "proofYear": "२०२५–२६",
+    "docs": [
+      "identity",
+      "address",
+      "income",
+      "declaration"
+    ],
+    "step": 0,
+    "status": "review",
+    "id": "TH-112",
+    "name": "नील मोरे",
+    "area": "घोडबंदर",
+    "date": "2026-12-14",
+    "declared": 295000,
+    "proof": 295000,
+    "history": [
+      {
+        "action": "received",
+        "actor": "अर्ज नोंदणी",
+        "at": "2026-12-14T05:00:00.000Z",
+        "note": "प्रात्यक्षिकासाठी काल्पनिक नोंद"
+      }
+    ]
+  },
+  {
+    "year": "२०२५–२६",
+    "proofYear": "२०२५–२६",
+    "docs": [
+      "identity",
+      "address",
+      "income",
+      "declaration"
+    ],
+    "step": 0,
+    "status": "review",
+    "id": "TH-115",
+    "name": "प्राजक्ता साळुंखे",
+    "area": "नौपाडा",
+    "date": "2026-12-16",
+    "declared": 251000,
+    "proof": 251000,
+    "history": [
+      {
+        "action": "received",
+        "actor": "अर्ज नोंदणी",
+        "at": "2026-12-16T05:00:00.000Z",
+        "note": "प्रात्यक्षिकासाठी काल्पनिक नोंद"
+      }
+    ]
+  },
+  {
+    "year": "२०२५–२६",
+    "proofYear": "२०२५–२६",
+    "docs": [
+      "identity",
+      "income",
+      "declaration"
+    ],
+    "step": 0,
+    "status": "review",
+    "id": "TH-117",
+    "name": "अभय कदम",
+    "area": "कोपरी",
+    "date": "2026-12-17",
+    "declared": 210000,
+    "proof": 210000,
+    "history": [
+      {
+        "action": "received",
+        "actor": "अर्ज नोंदणी",
+        "at": "2026-12-17T05:00:00.000Z",
+        "note": "प्रात्यक्षिकासाठी काल्पनिक नोंद"
+      }
+    ]
+  }
+]
